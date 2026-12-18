@@ -1,0 +1,17 @@
+{
+  "id": "road-trip",
+  "title": "ROAD TRIP",
+  "author": "Press Play On Tape",
+  "version": "1.0.0",
+  "description": "Drive across the country through desert, tropics, snow, city lights and corn fields, day and night. ",
+  "genre": "Racing",
+  "cartImage": "docs/cart.png",
+  "buttons": [
+    {"control": "A", "action": "Accelerate / confirm"},
+    {"control": "B", "action": "Brake (A released) / back"},
+    {"control": "LEFT / RIGHT", "action": "Steer"},
+    {"control": "UP / DOWN", "action": "Change gear (manual)"},
+    {"control": "SELECT", "action": "The radio: change station or turn it off"},
+    {"control": "START", "action": "Hold 3 s: back to the game menu"}
+  ]
+}
